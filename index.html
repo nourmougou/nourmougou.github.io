@@ -94,7 +94,13 @@ h2{font-size:clamp(34px,5vw,62px);letter-spacing:-.05em;line-height:1.02;margin:
 .cover img.contain{object-fit:contain;background:#fff;object-position:center}
 .project:hover .cover img{transform:scale(1.04)}
 
-.journey{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.certs-title{font-family:var(--serif);font-weight:400;font-size:30px;margin:40px 0 16px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+.cert{display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.cert h3{font-size:17px;line-height:1.35}
+.cert p{color:var(--muted);font-size:13px}
+.cert small{font:10px var(--mono);color:var(--muted);overflow-wrap:anywhere}
+.cert .link{margin-top:auto;padding-top:8px}
 .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px}
 .card h3{font-family:var(--serif);font-weight:400;font-size:30px;margin-bottom:12px}
 .contact{text-align:center;background:radial-gradient(circle at 50% 110%,#d9ceff,transparent 60%),linear-gradient(#fbf7f6,#fde9ee)}
@@ -128,7 +134,6 @@ dialog::backdrop{background:rgba(40,28,70,.5);backdrop-filter:blur(8px)}
   .skills{grid-template-columns:repeat(2,1fr)}
   .facts{grid-template-columns:repeat(2,1fr)}
   .project{position:static;grid-template-columns:1fr;padding:26px}
-  .journey{grid-template-columns:1fr}
 }
 @media(max-width:600px){
   nav{padding:10px;gap:0}.brand{display:none}
@@ -297,9 +302,14 @@ dialog::backdrop{background:rgba(40,28,70,.5);backdrop-filter:blur(8px)}
   <div class="wrap">
     <div class="label">04 / Learning journey</div>
     <h2>Learning that <em>compounds.</em></h2>
-    <div class="journey">
-      <div class="card reveal"><h3>Education</h3><p><b>ESPRIT</b><br>Engineering studies in Cloud Systems Architecture.</p></div>
-      <div class="card reveal"><h3>Certifications & training</h3><p>Hedera Certified Developer Associate (HCDA)<br>AWS Cloud Practitioner Essentials — training<br>KodeKloud Crash Course: AI-Powered DevOps — training</p></div>
+    <div class="card reveal"><h3>Education</h3><p><b>ESPRIT</b><br>Engineering studies in Cloud Systems Architecture.</p></div>
+    <h3 class="certs-title">Certifications &amp; training</h3>
+    <div class="certs">
+      <div class="cert reveal"><span class="label">Nov 2026</span><h3>Hedera Certified Developer Associate (HCDA)</h3><p>The Hashgraph Association</p><small>ID: e049f4f2-ff1b-4c39-8a7e-750c32edf2f8</small><a class="link" href="https://certs.hashgraphdev.com/e049f4f2-ff1b-4c39-8a7e-750c32edf2f8.pdf?v=dff51aff" target="_blank" rel="noreferrer">Show credential ↗</a></div>
+      <div class="cert reveal"><span class="label">Nov 2026</span><h3>Hedera Certified Foundation (HCF)</h3><p>The Hashgraph Association</p><small>ID: 8f69a9eb-4706-4eb6-b76d-545e423eb501</small><a class="link" href="https://certs.hashgraphdev.com/8f69a9eb-4706-4eb6-b76d-545e423eb501.pdf?v=c245012f" target="_blank" rel="noreferrer">Show credential ↗</a></div>
+      <div class="cert reveal"><span class="label">Oct 2026</span><h3>AWS Academy Graduate – Cloud Operations (Training Badge)</h3><p>Amazon Web Services (AWS)</p><a class="link" href="https://www.credly.com/badges/ee065ca6-4899-46b0-ba50-cc8e2257beb3" target="_blank" rel="noreferrer">Show credential ↗</a></div>
+      <div class="cert reveal"><span class="label">Sep 2026</span><h3>Crash Course: AI-Powered DevOps</h3><p>KodeKloud</p><small>ID: c4ed1cdd-ba3e-4ef8-9ffd-ee756b70a7d3</small><a class="link" href="https://learn.kodekloud.com/certificate/c4ed1cdd-ba3e-4ef8-9ffd-ee756b70a7d3" target="_blank" rel="noreferrer">Show credential ↗</a></div>
+      <div class="cert reveal"><span class="label">Aug 2026</span><h3>AWS Cloud Practitioner Essentials</h3><p>Amazon Web Services (AWS)</p></div>
     </div>
   </div>
 </section>
@@ -352,7 +362,7 @@ const projects={
   },
   'tunisia-hub':{
     details:['Combines development and cloud topics.'],
-    media:[video('media/Tunisiahub.mp4')]
+    media:[video('media/tunisiaHub.mp4')]
   },
   cloudguard:{
     details:['Designed around a lightweight Kubernetes cluster and GitOps synchronization.','Project architecture includes security scanning, monitoring, policy controls and an AI-assisted security advisor.'],
