@@ -247,12 +247,12 @@ dialog::backdrop{background:rgba(40,28,70,.5);backdrop-filter:blur(8px)}
         </div>
         <div class="cover"><span>St</span></div>
       </article>
-      <article class="project" data-group="cloud">
+           <article class="project" data-group="cloud">
         <div>
-          <span class="label">Full-Stack · Cloud</span><span class="status">Project completed</span>
+          <span class="label">Cloud Infrastructure · Full-Stack</span><span class="status">Project completed</span>
           <h3>TunisiaHub</h3>
-          <p>A full-stack project combining application development with cloud-oriented engineering.</p>
-          <div class="tags"><span class="tag">Development</span><span class="tag">Cloud</span></div>
+          <p>A full-stack Angular and Spring Boot application deployed on Kubernetes within a private OpenStack cloud that I designed and deployed.</p>
+          <div class="tags"><span class="tag">OpenStack</span><span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Helm</span><span class="tag">Ansible</span><span class="tag">Heat</span><span class="tag">Angular</span><span class="tag">Spring Boot</span></div>
           <button class="btn primary" type="button" data-open="tunisia-hub">Watch demo ↗</button>
         </div>
         <div class="cover"><span>TH</span></div>
@@ -375,9 +375,14 @@ const projects={
     details:['Designed around simplifying access to student services.','Built with JavaFX, FXML, MySQL, Symfony, FlutterFlow and Firebase.'],
     media:[video('media/Studar.mp4')]
   },
-  'tunisia-hub':{
-    details:['Combines development and cloud topics.'],
-    media:[video('media/Tunisiahub.mp4')]
+   'tunisia-hub':{
+    details:[
+      'Designed and deployed a private cloud environment using OpenStack, with automated infrastructure provisioning through Heat and Ansible.',
+      'Developed a full-stack Angular and Spring Boot application and containerized it with Docker.',
+      'Deployed the application on Kubernetes using Helm within the OpenStack environment.',
+      'Gained hands-on experience in cloud networking, compute resources, container orchestration and automated deployment.'
+    ],
+    media:[video('media/tunisiaHub.mp4')]
   },
   cloudguard:{
     details:['Designed around a lightweight Kubernetes cluster and GitOps synchronization.','Project architecture includes security scanning, monitoring, policy controls and an AI-assisted security advisor.'],
