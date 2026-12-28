@@ -227,12 +227,12 @@ dialog::backdrop{background:rgba(40,28,70,.5);backdrop-filter:blur(8px)}
       <button class="filter" type="button" data-filter="cloud">Cloud</button>
     </div>
     <div id="list">
-      <article class="project" data-group="development">
+          <article class="project" data-group="development">
         <div>
-          <span class="label">Software Development</span><span class="status">Project completed</span>
+          <span class="label">Full-Stack Web Development</span><span class="status">Project completed</span>
           <h3>CollaboraPro</h3>
-          <p>A development project from my software portfolio. Explore its screenshots and source code.</p>
-          <div class="tags"><span class="tag">Software Development</span></div>
+          <p>A collaborative project management platform (HOTIX, 2024–2025) that simplifies project management, improves team coordination and centralizes communication between administrators, development teams and clients.</p>
+          <div class="tags"><span class="tag">C#</span><span class="tag">ASP.NET Core 8</span><span class="tag">Razor Pages / Blazor</span><span class="tag">Bootstrap 5</span><span class="tag">MySQL</span><span class="tag">Entity Framework Core</span><span class="tag">ASP.NET Core Identity</span><span class="tag">REST API</span><span class="tag">Swagger</span></div>
           <button class="btn primary" type="button" data-open="collaborapro">View project ↗</button>
         </div>
         <div class="cover"><span>CP</span><img src="media/CollaboraPro1.png" alt="CollaboraPro screenshot"></div>
@@ -352,10 +352,24 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 /* ---------- project data ---------- */
 const video=path=>({type:'video',path,label:'Project demo video'});
 const projects={
-  collaborapro:{
-    details:['Software development project.'],
+    collaborapro:{
+    details:[
+      '<b>Projects:</b> creation, submission, approval or rejection, deadlines and team assignment.',
+      '<b>Tasks:</b> descriptions, deadlines and status tracking.',
+      '<b>Access and accounts:</b> registration, secure authentication, role-based access control and profiles.',
+      '<b>Teamwork:</b> dedicated responsibilities for Product Owners, Scrum Masters and Developers.',
+      '<b>Clients:</b> project consultation, progress monitoring, evaluations and feedback.',
+      '<b>Admin dashboard:</b> overview of projects, users, clients and team members.',
+      '<b>API:</b> REST endpoints documented and tested with Swagger.',
+      '<b>Architecture:</b> layered architecture, MVC and Repository Pattern, designed with UML use-case and class diagrams.',
+      '<b>Tools:</b> Visual Studio 2022 and Git.',
+      '<b>Skills developed:</b> full-stack development, database design, software architecture and Agile project management.'
+    ],
     link:'https://github.com/nourmougou/CollaboraProF.git',
-    media:Array.from({length:9},(_,i)=>({type:'image',path:`media/CollaboraPro${i+1}.png`,label:`Screenshot ${i+1}`}))
+    media:[
+      {type:'pdf',path:'media/CollaboraPro.pdf',label:'CollaboraPro project report'},
+      ...Array.from({length:9},(_,i)=>({type:'image',path:`media/CollaboraPro${i+1}.png`,label:`Screenshot ${i+1}`}))
+    ]
   },
   studar:{
     details:['Designed around simplifying access to student services.','Built with JavaFX, FXML, MySQL, Symfony, FlutterFlow and Firebase.'],
